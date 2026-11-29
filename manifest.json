@@ -1,25 +1,25 @@
 {
-  "version": "v1.0.17",
+  "version": "v1.0.18",
   "prerelease": false,
-  "published_at": "2026-11-22T22:58:43Z",
+  "published_at": "2026-11-29T17:09:08Z",
   "assets": {
-    "windows-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17/litefinga-desktop-v1.0.17-windows-amd64.zip",
-    "windows-amd64-msi": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17/litefinga-desktop-v1.0.17-windows-amd64.msi",
-    "darwin-arm64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17/litefinga-desktop-v1.0.17-darwin-arm64.dmg",
-    "darwin-arm64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17/litefinga-desktop-v1.0.17-darwin-arm64.zip",
-    "darwin-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17/litefinga-desktop-v1.0.17-darwin-amd64.dmg",
-    "darwin-amd64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17/litefinga-desktop-v1.0.17-darwin-amd64.zip",
-    "linux-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17/litefinga-desktop-v1.0.17-linux-amd64.deb",
-    "linux-amd64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17/litefinga-desktop-v1.0.17-linux-amd64.tar.gz"
+    "windows-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18/litefinga-desktop-v1.0.18-windows-amd64.zip",
+    "windows-amd64-msi": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18/litefinga-desktop-v1.0.18-windows-amd64.msi",
+    "darwin-arm64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18/litefinga-desktop-v1.0.18-darwin-arm64.dmg",
+    "darwin-arm64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18/litefinga-desktop-v1.0.18-darwin-arm64.zip",
+    "darwin-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18/litefinga-desktop-v1.0.18-darwin-amd64.dmg",
+    "darwin-amd64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18/litefinga-desktop-v1.0.18-darwin-amd64.zip",
+    "linux-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18/litefinga-desktop-v1.0.18-linux-amd64.deb",
+    "linux-amd64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18/litefinga-desktop-v1.0.18-linux-amd64.tar.gz"
   },
   "checksums": {
-    "windows-amd64": "sha256:73bbf771cd237112d8c81fe94fba9746c8ee8f079682f7951f489fbcfeb70db2",
+    "windows-amd64": "sha256:22e9179ad887797549cd79cd6c8de173929bf4640354af32013ff2d90c0af75f",
     "windows-amd64-msi": null,
-    "darwin-arm64": "sha256:67e18c9a1f3f42dacfaba345301f10f9abdb68b3d2311d8fb9d974092fc2d49b",
-    "darwin-arm64-update": "sha256:fc14ffb63c64788cfe3e493b82b9e25034a2b2259b565e80e1cc355f1fa6cfb0",
-    "darwin-amd64": "sha256:eda6e732533becac8ef57ec6bdec85f8706b28fc4c8a2f2fdca91f562cf566b5",
-    "darwin-amd64-update": "sha256:cf6b529d1005fe298d108cf9acaeeecdf63c2a47efa479d8741ec223942d21fc",
-    "linux-amd64": "sha256:98f048a1a722c20da26e30a83a8f36fd512fb2e684de0180d4ec0a76f21b5a57",
-    "linux-amd64-update": "sha256:4214eaf1a08d2e49253a17ff6597b5a6e920f52680a8cb52b396aa23759e30eb"
+    "darwin-arm64": "sha256:014fa896170b9ab2916f329a39ab1b7ec477d7a8fd8247249b306ae72657df81",
+    "darwin-arm64-update": "sha256:847161298df16f0c34252a21eaab0c600821291cffbcdf696db2bebad3619b3a",
+    "darwin-amd64": "sha256:4c462900d5214b0ffa4b4ddb0b964325e38c5af6c8948ad69f25a0a69e2e38cf",
+    "darwin-amd64-update": "sha256:b6d87e80eaa84bce71431929b49cbe4876ea461f4dcf0a26c37fe45aea69a86a",
+    "linux-amd64": "sha256:9c975e5765579127dff9577f49808d9d80ef3bb9a59f88bc58274e4f878dafa7",
+    "linux-amd64-update": "sha256:c88dfed91230e40201cb1a43db5c9f15c5ae3dbb2c5235d614b73f3e4f03dd11"
   }
 }
