@@ -1,27 +1,27 @@
 {
-  "version": "v1.0.17-pre.135.1",
+  "version": "v1.0.18-pre.136.1",
   "prerelease": true,
-  "published_at": "2026-11-22T22:28:05Z",
-  "litefinga_bot_ref": "v0.0.124-pre.124.1",
+  "published_at": "2026-11-29T16:48:58Z",
+  "litefinga_bot_ref": "v0.0.127-pre.127.1",
   "litefinga_bot_source": "prerelease",
   "assets": {
-    "windows-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17-pre.135.1/litefinga-desktop-v1.0.17-pre.135.1-windows-amd64.zip",
-    "windows-amd64-msi": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17-pre.135.1/litefinga-desktop-v1.0.17-pre.135.1-windows-amd64.msi",
-    "darwin-arm64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17-pre.135.1/litefinga-desktop-v1.0.17-pre.135.1-darwin-arm64.dmg",
-    "darwin-arm64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17-pre.135.1/litefinga-desktop-v1.0.17-pre.135.1-darwin-arm64.zip",
-    "darwin-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17-pre.135.1/litefinga-desktop-v1.0.17-pre.135.1-darwin-amd64.dmg",
-    "darwin-amd64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17-pre.135.1/litefinga-desktop-v1.0.17-pre.135.1-darwin-amd64.zip",
-    "linux-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17-pre.135.1/litefinga-desktop-v1.0.17-pre.135.1-linux-amd64.deb",
-    "linux-amd64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.17-pre.135.1/litefinga-desktop-v1.0.17-pre.135.1-linux-amd64.tar.gz"
+    "windows-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18-pre.136.1/litefinga-desktop-v1.0.18-pre.136.1-windows-amd64.zip",
+    "windows-amd64-msi": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18-pre.136.1/litefinga-desktop-v1.0.18-pre.136.1-windows-amd64.msi",
+    "darwin-arm64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18-pre.136.1/litefinga-desktop-v1.0.18-pre.136.1-darwin-arm64.dmg",
+    "darwin-arm64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18-pre.136.1/litefinga-desktop-v1.0.18-pre.136.1-darwin-arm64.zip",
+    "darwin-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18-pre.136.1/litefinga-desktop-v1.0.18-pre.136.1-darwin-amd64.dmg",
+    "darwin-amd64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18-pre.136.1/litefinga-desktop-v1.0.18-pre.136.1-darwin-amd64.zip",
+    "linux-amd64": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18-pre.136.1/litefinga-desktop-v1.0.18-pre.136.1-linux-amd64.deb",
+    "linux-amd64-update": "https://github.com/escltd/litefinga-desktop-releases/releases/download/v1.0.18-pre.136.1/litefinga-desktop-v1.0.18-pre.136.1-linux-amd64.tar.gz"
   },
   "checksums": {
-    "windows-amd64": "sha256:0153e4daf00db4f5cf0d9b9ba8494af322d2bc28bdcfae548c3b95a7c40d166e",
+    "windows-amd64": "sha256:cf06bcb2bdc02e3c5d2678e0758d1f85836feb15fff2284169ba51eacdeaddb6",
     "windows-amd64-msi": null,
-    "darwin-arm64": "sha256:581fe91d522eca6924428a6e3c02c83c427b31cad8db9f1e9e792983a162214f",
-    "darwin-arm64-update": "sha256:cdf56d2459a878b34d89af376b4ff14ad1a7ac61360e5a9fdd4a557a01de8560",
-    "darwin-amd64": "sha256:c9b53623a1768bfaf6d3a900f0bd08f0f5df6d9189d7280183c4345f8348e3cb",
-    "darwin-amd64-update": "sha256:59a7f27f31b0124b35b8f3b89b1c3ae9ef8bf019d263f5c1bcd4dfd6e6c67b9c",
-    "linux-amd64": "sha256:06115665ee89debf3c9ac12cd165d3da6988fb4fa8d1fe2a9d1e5510f7000bfd",
-    "linux-amd64-update": "sha256:fbfab0fd0a82e78f797fb013558a55339d8e4c160926f3bbcd91388451e78b5a"
+    "darwin-arm64": "sha256:5f5fbb1811bb7f16cc508b3329214347e35b568f44e842e7601c26782e73eb57",
+    "darwin-arm64-update": "sha256:3faf4465592262db1e911ca8be1a7341a9d1d7a6d0e9dd968a52c705a2252da4",
+    "darwin-amd64": "sha256:9e48c13063282773c4465b53b4c79c1a6c2e4f51086c7b97d1faf2c6a9cfd445",
+    "darwin-amd64-update": "sha256:16979fc3eba99a53a2dea52bb150138a5057e659697139c2effef11f1c5f6e33",
+    "linux-amd64": "sha256:14c2ac0b705166eec0d401298a921691182526d1a07d7954ecfb69c23bca77dd",
+    "linux-amd64-update": "sha256:fff52462134a4b6cd1843d54f9680b6f156cd7c051b51bccc76c2757cc64777b"
   }
 }
